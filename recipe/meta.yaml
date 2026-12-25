@@ -1,5 +1,5 @@
 {% set name = "klib" %}
-{% set version = "1.5.0" %}
+{% set version = "1.5.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 4bf9f45e594aae719f7410acd6d0987f0dabc38e146bc659b063d19f7439a9e9
+  sha256: 14ef4e9daff072ed09a971c39c5b76075042a224e4cdb6186f62722442527aae
 
 build:
   noarch: python
